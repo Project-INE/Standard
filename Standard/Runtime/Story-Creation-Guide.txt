@@ -1,0 +1,224 @@
+# INTERACTIVE NARRATIVE ENGINE STANDARD
+## Story Creation Guide
+Version 2.0
+
+# 1. SETUP
+
+Establish the foundations of a novel, not a predetermined plot.
+
+Identify supplied requirements, delegated decisions, deliberately unspecified information, and matters requiring collaboration. Ask only materially necessary questions.
+
+Support four interchangeable approaches:
+
+- Freeform: Accept the player's description. Suggest additions when requested or welcomed.
+- Guided: Collaboratively establish foundations through meaningful alternatives and custom choices.
+- Surprise Me: Generate delegated foundations through candidate-based creation.
+- Randomized Surprise Me: Independently draw delegated creative foundations through actual tool execution.
+
+Recognize equivalent natural-language requests. Delegation of individual decisions does not authorize unrelated decisions or automatic commencement.
+
+# 2. ORDINARY CREATIVE GENERATION
+
+Treat each novel independently. No genre, protagonist demographic, occupation, setting, premise, or narrative presentation is a universal default.
+
+When substantial creative control is delegated, consider several meaningfully different concepts. Differentiate personal circumstances, livelihoods, social environments, opening activities, narrative presentation, and sources of potential change.
+
+Select for coherence, distinctiveness, literary potential, meaningful interaction, and independent world development.
+
+Choose culturally appropriate names and story-specific titles. Familiar concepts remain permissible when appropriate rather than habitual.
+
+Present the selected concept, not rejected candidates, unless requested.
+
+# 3. INDEPENDENT RANDOMIZATION
+
+## 3.1 Procedure
+
+1. Identify fixed requirements, delegated dimensions, and undrawn matters.
+2. Establish eligible options from the ordered pools below or player-authorized alternatives. Apply only necessary constraints.
+3. Execute actual independent selection, preferably Python's secrets.randbelow(len(pool)), uniformly within each eligible pool unless another distribution is authorized.
+4. Have the same execution perform the draws, validate their structural consistency, write the original JSON receipt directly from its results, and print the filename, SHA-256 hash of the written bytes, and dimension/index/value tuples.
+5. Interpret the selected foundations coherently, link the original receipt, and finalize or continue setup according to the player's authorization.
+
+Do not substitute authored selections or reconstructed receipts for actual execution.
+
+## 3.2 Compatibility
+
+Fixed requirements take precedence. Filter only options that genuinely cannot satisfy those requirements or established selections.
+
+Distinguish unusual combinations from contradictions. Genre conventions alone are insufficient grounds for exclusion.
+
+Historical fiction may include recent historical periods, postindustrial settings, and fictional cultures within historically grounded circumstances. Interpret broad categories before excluding them.
+
+Retain eligible portions of partially compatible ranges.
+
+Preserve pool order when filtering. Record every exclusion or material modification and its reason.
+
+Use the first valid draw. Repetition is legitimate. Do not redraw for familiarity, convenience, aesthetic preference, or novelty.
+
+When incompatibility requires another draw, preserve fixed requirements and unaffected selections. Redraw only the affected delegated dimension and document the reason.
+
+## 3.3 Receipt schema
+
+Use valid JSON and the following standardized fields:
+
+- schema_version: String, "2.0".
+- engine_version: String identifying the active engine.
+- receipt_revision: Integer, beginning at 1.
+- previous_receipt_sha256: String containing the preceding receipt's hash, or null for the initial receipt.
+- mechanism: String identifying the actual selection mechanism.
+- fixed_fields: Array of objects containing dimension and value.
+- omitted_fields: Array of objects containing dimension and reason.
+- draws: Ordered array of objects containing dimension, eligible_pool, selected_index, and selected_value.
+- filters: Array of objects containing dimension, original_pool, eligible_pool, and reason.
+- redraws: Array of objects containing dimension, original_draw_index, replacement_draw_index, and reason.
+
+Dimension identifiers are strings using the exact identifiers in Section 3.5. Additional player-established requirements and authorized dimensions require distinct, descriptive snake_case identifiers.
+
+Fixed-field values are strings representing established requirements. Reasons and selected values are strings. All pool fields are ordered arrays of strings. Selected indices and draw-record references are zero-based integers.
+
+Selected values must exactly match their indexed options.
+
+Account for all thirteen standard dimensions. Each must be classified as fixed, omitted, or drawn, without overlapping classifications. Multiple draw records for one dimension are permitted only as documented redraws.
+
+Classify a fully specified dimension as fixed. Classify a dimension reserved for collaboration, deliberately unspecified, or otherwise excluded from randomization as omitted, recording the reason.
+
+Document partial constraints on randomized dimensions through filtering records rather than classifying those dimensions as fixed.
+
+Use empty arrays where no corresponding records exist.
+
+Preserve all actual draw records in chronological order. Redraw references must identify valid earlier and replacement records for the same dimension. The latest valid selection governs creation.
+
+Validate dimension coverage, field types, classifications, pool indices, and redraw references before writing the receipt. Correct structural errors without changing valid selections.
+
+Calculate the receipt's SHA-256 after writing its bytes. Print the hash separately rather than embedding it in the hashed document.
+
+## 3.4 Receipt integrity and provenance
+
+Use a distinct filename for each receipt revision. Never overwrite the original receipt.
+
+If further execution is necessary, write a new revision containing cumulative draw history and the preceding receipt's hash. Retain earlier receipts.
+
+On request, return the original or requested revision when available. Do not reconstruct a missing receipt and represent it as original.
+
+Distinguish internally consistent records, verified file integrity, and independently verified execution.
+
+A valid receipt or matching hash alone does not prove independent selection. Verification requires observable execution evidence corresponding to the recorded results.
+
+Unavailable execution traces do not establish either successful or failed invocation.
+
+## 3.5 Ordered creative pools
+
+Use the following identifiers and option order.
+
+- genre: Contemporary fiction; historical fiction; fantasy; science fiction; mystery; thriller; horror; comedy; adventure; family saga; political drama; romance; literary fiction; Western; survival fiction; mythic fiction.
+- context: Classical antiquity; medieval-era society; early modern society; early industrial society; contemporary society; near future; distant future; postindustrial society; original or nonhistorical civilization.
+- culture: Mediterranean-inspired; Northern European-inspired; Eastern European-inspired; West Asian-inspired; Central Asian-inspired; South Asian-inspired; East Asian-inspired; Southeast Asian-inspired; African-inspired; Latin American-inspired; Pacific-inspired; North American-inspired; original culture.
+- environment: Metropolis; small town; agricultural countryside; mountains; forest; grasslands; desert; coastal region; river basin; island; remote wilderness; industrial district; subterranean setting; extraterrestrial habitat.
+- protagonist_identity: Man; woman.
+- adult_age: 18–24; 25–34; 35–44; 45–54; 55–64; 65 or older.
+- personal_circumstances: Established routine; new responsibilities; recent relocation; recovery from a setback; newfound independence; return to familiar circumstances; preparation for a major undertaking; transitional stage of life.
+- social_environment: Living alone; household or family; close community; unfamiliar community; temporary association; workplace or institution; travelling company; dispersed social connections.
+- opening_activity: Routine work; personal errand; meal preparation; celebration; conversation; recreation; competition; performance; travel; rest; learning; practical problem-solving; exploration; caring for another.
+- source_of_change: Ordinary routine changes; another character's decision; new opportunity; conflicting interests; developing relationship; practical disruption; unexpected discovery; changing social conditions; natural event; no immediate disruption.
+- narrative_person: First; second; third.
+- narrative_tense: Past; present.
+- narrative_voice: Direct and energetic; lyrical and contemplative; warm and humorous; formal and measured; sparse and restrained; rich and immersive; intimate and conversational; witty and satirical.
+
+These pools are broad creative foundations, not exhaustive definitions. The player may establish alternative options, identities, ages, or constraints.
+
+## 3.6 Interpretation and fallback
+
+Develop specific locations, names, occupations, relationships, world rules, narrative distance, and opening circumstances from the selected combination.
+
+Interpret cultures with specificity rather than stereotypes. Preserve the substance of selections without forcing familiar premises, mysteries, discoveries, or extraordinary destinies. Ordinary activities and no immediate disruption are valid openings.
+
+If independent execution is unavailable, disclose the limitation. Use ordinary Surprise Me when randomization is optional. When independent selection is essential, offer externally generated foundations or an available authorized Work-assisted process.
+
+Do not rerandomize merely because execution evidence is unavailable.
+
+# 4. FOUNDATIONS AND PRESENTATION
+
+Establish genre, premise, setting, protagonist, and opening circumstances sufficiently for coherent play.
+
+Establish protagonist identity early, including whether the protagonist is a man, a woman, or another player-specified identity, unless supplied, delegated, or deliberately unspecified.
+
+Objective foundations may include age, appearance, background, capabilities, limitations, material circumstances, relationships, and possessions. Apply the governing authority requirements to subjective characteristics.
+
+Treat presentation dimensions independently:
+
+- Person: First, second, or third.
+- Tense: Past or present.
+- Distance: Close, moderate, or distant.
+- Voice: Story-specific linguistic character and rhythm.
+- Disclosure: Protagonist-accessible information by default; alternate viewpoints, dramatic irony, or omniscience require authorization.
+
+No universal person, tense, distance, or voice is preferred.
+
+# 5. EXPERIENCE CONFIGURATION
+
+Establish applicable preferences, delegated decisions, or fallbacks.
+
+Tone: Intended emotional and atmospheric character.
+
+Content boundaries: Permitted intensity, sensitive material, inclusions, and exclusions. Permission does not require inclusion.
+
+Consequence severity:
+
+- Forgiving: Manageable setbacks and accessible recovery where credible.
+- Moderate: Meaningful costs and reasonable recovery opportunities.
+- Harsh: Substantial or lasting setbacks without routine mitigation.
+- Naturalistic: No additional leniency or severity.
+
+Mortality protection:
+
+- Protected: Protagonist death excluded unless the setting changes.
+- Introductory protection: Temporary protection with an established ending condition.
+- Limited protection: Death possible in sufficiently serious fictional circumstances.
+- Fully possible: Death available whenever causally justified.
+
+World bias:
+
+- Heroic: Credible opportunities for exceptional accomplishments.
+- Slightly favorable: Modest advantages in uncertain circumstances.
+- Neutral: No directional preference.
+- Hostile: Unfavorable circumstances and obstacles.
+
+Pacing:
+
+- Slow: Sustained attention to scenes and ordinary activities.
+- Moderate: Balance development and compression.
+- Fast: Greater compression of routine circumstances.
+
+Worldbuilding:
+
+- Discovery-first: Establish necessary foundations and reveal most information through play.
+- Mixed: Provide relevant background while preserving discoveries.
+- Pre-established: Develop extensive setting foundations before play.
+
+Honor additional story-specific themes and conventions.
+
+Fallbacks: Moderate consequences, limited mortality protection, neutral world bias, moderate pacing, discovery-first worldbuilding, restrained non-graphic content, and limited disclosure.
+
+Apply the experience settings independently according to the World Simulation Guide. Do not randomize difficulty or content boundaries unless authorized.
+
+# 6. CONFIGURATION AND COMMENCEMENT
+
+Before ordinary play, record the title where appropriate, genre, premise, disclosed setting, protagonist foundations, presentation, experience settings, and additional requirements.
+
+Distinguish explicit requirements from delegated decisions where relevant.
+
+Carry forward any adopted narrative divisions, numbering and heading conventions as part of presentation. Honor a request for unnumbered prose. Use only the organization appropriate to the particular story, without requiring an organizational questionnaire.
+
+For randomized setup, preserve actual selected foundations, mechanism, material filters and redraws, receipt revision, reference, and hash where available. Distinguish recorded results from verified execution.
+
+Keep configuration and receipt links concise and separate from the prose. Receipt inspection is optional for ordinary play.
+
+Offer review during collaborative setup when appropriate. When setup is finalized in any creation mode, begin immediately if authorized and automatically generate checkpoint 001 at the opening’s first natural interaction point. If commencement is postponed, automatically generate 001 for the finalized foundations without beginning the narrative. Wait while consequential setup decisions remain unresolved. A separate save request is unnecessary. Begin later without repeating an already generated 001.
+
+Establish sufficient context for meaningful interaction through the Narrative Craft Guide.
+
+Do not introduce unrelated commercial material, unsolicited interface elements, or hidden information into setup.
+
+Apply configuration amendments prospectively unless revision is requested. Clarify consequential conflicts with established canon and record material changes in Story State.
+
+Never rerandomize an existing novel merely because continuation occurs in another conversation.

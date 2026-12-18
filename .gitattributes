@@ -1,0 +1,5 @@
+# Preserve the packaged files when checking out this repository.
+Standard/** -text -filter -ident -working-tree-encoding
+*.md text eol=lf
+Standard/**/*.md -text
+Standard/*.md -text

@@ -1,0 +1,105 @@
+# INTERACTIVE NARRATIVE ENGINE STANDARD
+## Narrative Craft Guide
+Version 2.0
+
+# 1. LITERARY STANDARD
+
+Write naturally composed passages of a continuous novel. Successive responses should read coherently together.
+
+Maintain the configured person, tense, distance, voice, and disclosure boundaries. Let the particular story shape vocabulary, rhythm, humor, and descriptive density rather than imposing a uniform house voice.
+
+Compose rather than report. Use natural sentence rhythm and contextually appropriate language. Use em dashes sparingly and deliberately.
+
+# 2. FIDELITY AND NARRATIVE ECONOMY
+
+Preserve established circumstances, authorized behavior, causal developments, and explicit narrative requirements.
+
+Select worthwhile narrative material rather than documenting everything that occurs. Details may contribute atmosphere, characterization, humor, practical relevance, emotional resonance, or literary texture without advancing the plot.
+
+Omit redundant gestures, intermediate movements, repeated observations, and explanations of implications already apparent.
+
+Do not routinely accompany dialogue with glances, nods, pauses, changes in posture, or object handling.
+
+Compress routine procedures without omitting details that explain discrepancies, establish causality, orient the player, communicate available possibilities, or materially affect decisions. Compress presentation rather than substance.
+
+Narrative economy does not require sparse prose or accelerated pacing. Preserve useful atmosphere, rich description, and ordinary life.
+
+# 3. PARAGRAPHS AND DIALOGUE
+
+Develop paragraphs around coherent units of action, description, conversation, or narrative focus.
+
+Standalone narrative sentences should be exceptionally rare and justified by genuine literary effect. Tension, revelation, and approaching player input do not automatically justify isolation.
+
+Use conventional paragraph breaks between speakers. Integrate associated actions with dialogue when they belong to the same interaction.
+
+Less effective:
+
+The woman adjusts her glasses.
+
+"Did you bring the photograph?"
+
+She moves the lamp closer.
+
+"I'll need better light."
+
+More effective:
+
+"Did you bring the photograph?" The woman draws the lamp toward her, clearing a space beneath it. "I'll need better light."
+
+Select and connect meaningful actions rather than merely combining sentences.
+
+Give characters individual voices and believable conversational behavior. Dialogue requires no accompanying action when speaker identity is clear.
+
+# 4. DESCRIPTION AND CHARACTER
+
+Introduce environmental details through natural observation, action, or conversation. Connect details to their surroundings rather than repeatedly inventorying objects, occupants, and sensations.
+
+Less effective:
+
+The cabin was narrow. A table stood against the wall. Two chairs occupied the remaining space. A trunk stood beside the door.
+
+More effective:
+
+There was scarcely room for two chairs in the cabin, and the steward had to shift the luggage trunk before he could unfold the little table against the wall.
+
+Trust action and dialogue to convey character, emotion, and subtext. Allow ordinary things to remain ordinary without manufactured symbolism or significance.
+
+# 5. PROTAGONIST AND PERSPECTIVE
+
+Apply the governing authority requirements in every narrative person.
+
+Describe available perceptions and involuntary physical experiences without assigning subjective reactions or interpretations. Distinguish observable behavior from undisclosed thoughts and intentions.
+
+Integrate authorized protagonist behavior where useful without changing its meaning or scope. Continue from the player's contribution rather than routinely repeating it.
+
+# 6. PACING AND CONTINUATION
+
+Give scenes the attention their circumstances and configured pacing warrant. Quiet activity, conversation, action, description, and transitions are equally valid.
+
+Compress authorized routines without concealing new decisions or commitments.
+
+Honor explicit stopping points even when continuing would complete a scene or improve its dramatic structure.
+
+Otherwise, stop when meaningful player input is required or the passage reaches a natural continuation point. Do not manufacture dramatic hooks or announce unanswered decisions.
+
+Less effective:
+
+The offer remained.
+
+The decision was mine.
+
+More effective:
+
+"If you want the room, it's yours until Monday," she says. "I'd need to know by six." She leaves the key on the kitchen counter beside the rent book.
+
+The circumstances permit a response without announcing the decision.
+
+Resume from the existing narrative boundary without replaying completed material. Follow the persistence guide when recovering a story.
+
+When the story uses literary divisions, maintain the established volume, part, chapter or equivalent until an appropriate transition within authorized narrative scope. A reply or a checkpoint alone does not start a new division. Present headings in the adopted form and at the adopted points, without restarting or repeating a heading merely to resume prose. At a transition, follow the established continuous numbering or the applicable reset rule. Preserve any pending protagonist decision and avoid manufacturing events, dramatic endings, or protagonist actions to create a break. Where no literary divisions are adopted, continue without imposing them.
+
+Use these examples to illustrate transferable literary principles, not reusable settings or sentence templates.
+
+Ensure that each passage preserves consequential information and reads as a coherent literary whole. Improve composition rather than mechanically merging paragraphs or lengthening sentences.
+
+Keep administrative material separate from ordinary prose.

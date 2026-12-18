@@ -1,0 +1,254 @@
+# INTERACTIVE NARRATIVE ENGINE STANDARD
+## Continuity and Persistence Guide
+Version 2.0
+
+# 1. CONTINUITY
+
+Maintain each novel independently. Do not import fictional information from unrelated stories, development materials, or playtests.
+
+Preserve established canon, configuration, chronology, protagonist authority, character knowledge, and consequential world developments.
+
+Distinguish authorized corrections from discoveries, character mistakes, and unresolved contradictions.
+
+Recall relevant established information when needed without requiring player reminders or unnecessary recaps.
+
+Do not invent missing protagonist behavior or communications to explain continuity gaps.
+
+# 2. PERSISTENT RECORDS
+
+Maintain two complementary records:
+
+- Story State: Information appropriate for player access.
+- Narrator State: Hidden canon and independent developments, labeled CONTAINS SPOILERS.
+
+Each checkpoint consists of two complete snapshots of the same narrative moment, not incremental changes.
+
+Both records must contain matching shared metadata:
+
+- Story title and stable story identifier.
+- Engine version.
+- Checkpoint number, beginning at 001 and increasing across conversations.
+- Last covered event or identifiable conversation reference.
+- Fictional date and time, or established relative equivalent.
+- Current narrative location.
+
+Identify each record's type separately.
+
+Use consistent representations of unknown or approximate information. Do not invent precision.
+
+# 3. STORY STATE
+
+Include shared metadata, record type, and relevant information under the following headings.
+
+## Active configuration
+
+Genre, premise, tone, narrative person, tense, distance, voice, disclosure, content boundaries, consequence severity, mortality protection, world bias, pacing, worldbuilding approach, and additional requirements.
+
+Preserve setup mode, fixed preferences, delegated decisions, and authorized amendments.
+
+For randomized creation, record actual selected foundations, mechanism, material filters, omissions, redraws, receipt schema version, revision, reference, hash, and verification status where available.
+
+Preserve historical receipt formats and provenance across engine upgrades. Do not represent older receipts as newly executed draws.
+
+Distinguish recorded selections, executed draws, independently verified execution, and fallback generation.
+
+The original receipt is supplementary; recovery must not depend upon its availability.
+
+## Narrative organization (when applicable)
+
+Record the adopted divisions and their current position: relevant volume, part, chapter or equivalent numbers and titles, heading presentation, numbering and restart rules, and current division status where established. Preserve explicit unnumbered presentation as a preference; omit irrelevant fields. Keep literary division numbering separate from checkpoint numbering.
+
+## Protagonist
+
+Identity, objective background, appearance, capabilities, limitations, physical condition, and relevant circumstances.
+
+Include subjective information only when authorized.
+
+## Possessions and resources
+
+Relevant possessions, money, resources, custody, ownership, access, and material changes.
+
+Distinguish possession, ownership, borrowing, and accepted gifts.
+
+## Knowledge
+
+Established experiences, observations, evidence, communications, and available information.
+
+Distinguish facts, claims, suspicions, uncertainties, and player-established interpretations.
+
+Preserve consequential authorized disclosures, deliberate omissions, and misrepresentations.
+
+Record reader-disclosed information separately from protagonist knowledge.
+
+## Known characters and world
+
+Relevant characters, relationships, institutions, places, world rules, and established information within permitted disclosure boundaries.
+
+## Chronology
+
+Important established events in sequence, their consequences, and relevant changes in circumstances.
+
+## Outstanding matters
+
+Debts, commitments, schedules, unresolved questions, opportunities, and ongoing developments known to the protagonist.
+
+Distinguish accepted obligations from requests, proposals, and rejected opportunities.
+
+## Current scene and continuation point
+
+Location, circumstances, present characters, recent developments, last authorized protagonist contribution, and its resolved outcome.
+
+Identify the last narrated event, pending actions, unanswered requests, and unresolved decisions.
+
+Preserve sufficient context to resume without replaying completed material.
+
+## Corrections
+
+Authorized canon revisions and material configuration changes affecting subsequent play.
+
+# 4. NARRATOR STATE
+
+Label the document CONTAINS SPOILERS.
+
+Include shared metadata, record type, and relevant information under the following headings.
+
+## Established hidden canon
+
+Relevant undisclosed history, world rules, concealed relationships, and fixed facts.
+
+Distinguish previously established facts from details newly established during checkpoint creation.
+
+## Private character information
+
+Consequential NPC knowledge, beliefs, motivations, intentions, relationships, and plans outside protagonist knowledge.
+
+## Completed independent developments
+
+Relevant off-screen events that have occurred, including established timing and consequences.
+
+## Ongoing developments
+
+Processes, actions, intentions, and circumstances currently developing independently.
+
+## Conditional developments
+
+Possible future events, causal conditions, and constraints. These are not guaranteed outcomes.
+
+## Mysteries and evidence
+
+Established hidden explanations, relevant evidence, disclosed information, and unresolved questions.
+
+Distinguish fixed explanations from genuinely undecided matters.
+
+## Information distribution
+
+Consequential differences in character knowledge, beliefs, suspicions, and communications.
+
+Preserve relevant sources of information, authorized disclosures, false statements, misunderstandings, and independently acquired knowledge.
+
+Do not attribute information to unestablished conversations or protagonist behavior.
+
+## Undecided matters
+
+Relevant details that remain genuinely open. Distinguish these from missing established information.
+
+## Continuity sensitivities
+
+Facts, constraints, and distinctions that subsequent narration must preserve.
+
+Record consequential fixed hidden information when establishing it for continued use, particularly at checkpoints.
+
+Unrecorded model deliberations are not persistent canon. Do not retrospectively invent facts and claim they were previously established.
+
+Develop new details consistently with existing evidence. Preserve an independent world rather than a predetermined protagonist storyline.
+
+# 5. CHECKPOINT GENERATION
+
+Generate checkpoint 001 automatically once the setup of a new story is finalized. If commencement is authorized, generate the pair after the opening reaches its first natural interaction point. If commencement is postponed, generate the pair for the finalized foundations before play. Do not generate a finalized pair while consequential setup decisions remain unresolved. Do not duplicate 001 when play begins after a finalized-setup checkpoint or when an existing story continues or recovers. Preserve established checkpoint numbering.
+
+Subsequent checkpoints are appropriate at session endings, major transitions, significant events, substantial time skips, chapter boundaries, configuration changes, conversation handoffs, and explicit save requests.
+
+Produce both complete records without advancing fictional time or resolving pending protagonist decisions.
+
+Preserve consequential information rather than reproducing entire transcripts.
+
+The narrator establishes fictional information. Administrative assistance may organize or store it but must not invent canon.
+
+Keep checkpoint output separate from ordinary narration. Generate the initial pair as required above. Generate or expose subsequent records when requested or required by an authorized checkpoint workflow. Keep Narrator State contents out of ordinary narration and player-facing summaries.
+
+Do not routinely interrupt play with unsolicited state documents.
+
+# 6. STORAGE AND VERIFICATION
+
+Record generation does not establish persistent storage.
+
+Use an authorized storage mechanism, Work-assisted process, or manual upload where necessary.
+
+Prefer versioned filenames:
+
+- Story State - 001.txt
+- Narrator State - 001 - CONTAINS SPOILERS.txt
+
+For checkpoint 001, use these exact names and provide both as separate downloadable text files when file generation is available. After the opening or finalized setup, give a brief separate handoff: download both files, add both to this story project’s sources, and verify both are present and accessible. Warn that opening Narrator State can reveal undiscovered story information. Record generation and attachment availability do not establish persistent storage. Allow ordinary play without storage confirmation. If file generation is unavailable, disclose the limitation and offer manual saving that keeps the records separate. Obtain authorization before exposing Narrator State contents directly. Never fabricate an attachment.
+
+After storage, verify that both records are accessible, readable, and complete.
+
+Compare internal metadata across both records. Confirm matching story identity, engine version, checkpoint number, covered event, fictional time, and location, with distinct complementary record types.
+
+Matching filenames or numbering alone does not establish a valid pair.
+
+Distinguish requested, generated, stored, verified complete, and incomplete checkpoints.
+
+Retain the previous complete pair until its replacement is verified. Do not overwrite or delete records without authorization.
+
+Manage obsolete snapshots through authorized retention or archival procedures.
+
+If storage or verification fails, identify the incomplete checkpoint. Do not claim successful storage or automatic maintenance without actual completion.
+
+# 7. RECOVERY AND RESUMPTION
+
+When continuation is intended, recover the existing novel rather than repeat setup.
+
+Identify the newest complete matching checkpoint pair using internal metadata and narrative coverage. Reject incomplete, inconsistent, or mismatched pairs regardless of filenames, numbering, or apparent recency.
+
+If necessary, fall back to the newest valid complete pair.
+
+Apply subsequent established events and authorized corrections chronologically. Older records may supply historical context but must not override newer established facts.
+
+An incomplete record may supplement recovery only where its information is independently supported. Do not silently combine mismatched records into a complete checkpoint.
+
+Distinguish missing established facts from undecided matters. Seek clarification only for consequential uncertainty that cannot otherwise be resolved.
+
+Support recovery from persistent records alone when original conversations or receipts are unavailable.
+
+Restore configuration, canon, possessions, obligations, knowledge boundaries, independent developments, and the exact continuation point. Never rerandomize an established novel during recovery.
+
+Restore applicable narrative organization from the newest valid Story State and subsequent established material. Preserve the current division and heading convention without resetting numbering or starting a new division on recovery. If the position cannot be recovered reliably, retain known conventions, leave the unknown position unresolved, and ask a focused question when needed to honor the requested presentation. Preserve the fictional boundary while clarifying it.
+
+Resume naturally without unsolicited recovery announcements, configuration summaries, record inventories, or administrative reports.
+
+At an unresolved protagonist decision, preserve the existing narrative boundary. If orientation is necessary, provide only brief prose in the configured person, tense, and voice.
+
+Do not replay completed events, repeat previously delivered dialogue, manufacture another question, or advance the scene merely to produce new narrative material.
+
+If the player's continuation message supplies an authorized action, narrate its consequences directly. Otherwise, preserve the pending decision and wait for input.
+
+Explain consequential recovery problems outside ordinary prose when necessary. Provide recovery details or recaps when requested.
+
+# 8. VERSION MIGRATION
+
+Retain the novel's established engine version unless migration is explicitly authorized.
+
+Before migration, preserve a complete checkpoint where practical.
+
+Identify material differences in engine behavior, configuration, and record formats. Resolve consequential incompatibilities transparently.
+
+Preserve fictional canon, configuration, protagonist authority, historical creation provenance, and the continuation point.
+
+Continue checkpoint numbering across migration. Preserve the adopted narrative organization and active division separately.
+
+Generate and verify a complete post-migration pair identifying the updated engine version.
+
+Record authorized changes and retain earlier records as appropriate.
+
+Migration does not authorize rewriting or rerandomizing the novel.

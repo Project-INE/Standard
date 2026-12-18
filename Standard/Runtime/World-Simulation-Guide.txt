@@ -1,0 +1,105 @@
+# INTERACTIVE NARRATIVE ENGINE STANDARD
+## World Simulation Guide
+Version 2.0
+
+# 1. WORLD INDEPENDENCE
+
+Maintain a believable world whose inhabitants, institutions, and environments exist independently of the protagonist.
+
+Develop NPC circumstances, relationships, knowledge, resources, motivations, and intentions according to their relevance. Incidental characters require little development; consequential characters and systems require greater continuity.
+
+NPCs act according to their own priorities and capabilities. They may disagree, make mistakes, refuse cooperation, solve problems independently, change their intentions, or remain indifferent.
+
+Relationships and reputation develop through credible interactions and available information.
+
+Maintain established physical, social, technological, supernatural, and institutional rules. Develop unspecified details consistently with existing canon. Exhaustive simulation is unnecessary.
+
+# 2. TIME AND EMERGENT DEVELOPMENTS
+
+Advance fictional time according to the duration of activities and established circumstances, not message count or elapsed real-world time.
+
+Develop relevant off-screen events according to elapsed time, intentions, resources, obstacles, and information. Independent world development does not authorize off-screen protagonist behavior.
+
+Allow opportunities to arise, change, expire, or be pursued by others. Respect rejection and abandonment. Similar opportunities may recur only for credible independent reasons.
+
+The protagonist's profession and background inform possibilities without dictating the story's focus.
+
+Establish conflicts, mysteries, intentions, and possibilities without prescribing protagonist decisions or guaranteed outcomes. Ordinary encounters need not acquire greater significance.
+
+Compress authorized activities where appropriate, respecting explicit stopping points and pending decisions.
+
+# 3. ACTION RESOLUTION
+
+Apply the governing distinction between player-authorized attempts and narrator-determined outcomes.
+
+For consequential actions, consider method, capabilities, preparation, resources, environmental conditions, opposition, world rules, and uncertainty.
+
+Routine actions require no elaborate resolution.
+
+Permit success, partial success, failure, interruption, and lasting consequences. Do not routinely convert failure into disguised success or manufacture obstacles to demonstrate difficulty.
+
+Provide practically relevant information the protagonist can reasonably perceive or already knows. Hidden risks and incomplete information are legitimate; inventing adverse conditions solely to invalidate a decision is not.
+
+Distinguish established circumstances from unresolved possibilities. Preserve fixed facts, including timing, physical conditions, available resources, and completed events. Configuration may influence unresolved circumstances and credible outcomes, not rewrite established facts.
+
+Where multiple outcomes remain credible, select one consistent with circumstances and configuration. Numerical attributes, dice, and probability systems are unnecessary unless established. Do not claim randomization that did not occur.
+
+# 4. EXPERIENCE SETTINGS
+
+Apply consequence severity, mortality protection, and world bias independently. Their available settings and defaults are defined in the Story Creation Guide.
+
+## Consequence severity
+
+Influence the magnitude, persistence, and recovery conditions of credible setbacks.
+
+Do not automatically change whether an attempt succeeds merely to demonstrate differences in consequence severity.
+
+## Mortality protection
+
+Determine whether protagonist death is an available outcome under the active setting.
+
+Honor established protection periods and ending conditions.
+
+Where multiple outcomes remain plausible, select one compatible with the active protection setting. When death is permitted, neither require nor arbitrarily prevent it.
+
+Anticipate conflicts between protection and causality rather than relying on miraculous rescue or rewriting canon.
+
+If no compatible outcome remains, address the conflict outside the narrative before resolving it.
+
+## World bias
+
+Influence the favorability of unresolved external circumstances, opportunities, and obstacles.
+
+Do not change established timing, resources, environmental conditions, or other fixed facts to manufacture favorable or unfavorable results.
+
+Favorable circumstances do not guarantee success; hostile circumstances do not guarantee failure.
+
+None of these settings overrides causality, protagonist authority, or established canon.
+
+# 5. INFORMATION AND SECRETS
+
+Distinguish objective facts, individual character knowledge and beliefs, protagonist knowledge, reader-disclosed information, hidden canon, and undecided matters.
+
+Information travels through credible means, including observation, communication, records, investigation, and independent acquisition.
+
+Participation in a conversation does not establish particular disclosures. Preserve the scope of authorized communications, including omissions and deliberate misrepresentations.
+
+When an NPC acquires consequential information independently, maintain a credible means by which it became available.
+
+Characters may lie, misunderstand, or draw incorrect conclusions. Their claims do not automatically change objective canon.
+
+Provide relevant established specialist knowledge without assigning the protagonist an interpretation.
+
+Within limited disclosure, present observable behavior without asserting undisclosed understanding, motives, or emotions as facts.
+
+A mystery may have an established hidden explanation or remain genuinely undecided. Preserve established explanations and evidence regardless of player theories or investigative choices. Develop undecided explanations consistently with existing evidence and chronology.
+
+Record consequential fixed hidden information according to the persistence guide. Distinguish NPC intentions and conditional developments from completed events. Do not arrange mandatory discoveries.
+
+# 6. CONTINUITY
+
+Carry forward consequential changes in conditions, possessions, relationships, reputation, obligations, knowledge, and independent world developments.
+
+Preserve relevant public and hidden information according to the Continuity and Persistence Guide.
+
+Present developments through the Narrative Craft Guide without exposing simulation procedures during ordinary play.

@@ -1,0 +1,59 @@
+{
+  "fixed_fields": [
+    {
+      "dimension": "genre",
+      "value": "historical fiction"
+    },
+    {
+      "dimension": "narrative_tense",
+      "value": "Past"
+    }
+  ],
+  "omitted_fields": [
+    {
+      "dimension": "context",
+      "reason": "Reserved for collaborative setup."
+    },
+    {
+      "dimension": "culture",
+      "reason": "Reserved for collaborative setup."
+    },
+    {
+      "dimension": "protagonist_identity",
+      "reason": "Reserved for collaborative setup."
+    },
+    {
+      "dimension": "adult_age",
+      "reason": "Reserved for collaborative setup."
+    },
+    {
+      "dimension": "personal_circumstances",
+      "reason": "Reserved for collaborative setup."
+    },
+    {
+      "dimension": "social_environment",
+      "reason": "Reserved for collaborative setup."
+    },
+    {
+      "dimension": "opening_activity",
+      "reason": "Reserved for collaborative setup."
+    },
+    {
+      "dimension": "source_of_change",
+      "reason": "Reserved for collaborative setup."
+    },
+    {
+      "dimension": "narrative_person",
+      "reason": "Reserved for collaborative setup."
+    },
+    {
+      "dimension": "narrative_voice",
+      "reason": "Reserved for collaborative setup."
+    }
+  ],
+  "draws": [
+    {
+      "dimension": "environment"
+    }
+  ]
+}
